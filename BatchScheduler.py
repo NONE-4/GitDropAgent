@@ -31,12 +31,12 @@ def main() -> None:
         run_daily_batch,
         trigger=CronTrigger(hour=9, minute=0),
         id="daily_batch",
-        max_instances=1,       # 이전 작업이 안 끝났으면 중복 실행 방지
+        max_instances=1,       # 중복 실행 방지
         coalesce=True,         # 밀린 실행은 1번만 합쳐서 실행
         replace_existing=True,
     )
 
-    # 2) 5분마다 실행
+    # 2) 5분마다 실행 
     scheduler.add_job(
         run_interval_batch,
         trigger="interval",
