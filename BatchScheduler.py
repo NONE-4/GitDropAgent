@@ -1,4 +1,3 @@
-# 임포트
 import logging
 import time
 from datetime import datetime
