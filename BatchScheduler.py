@@ -1,3 +1,4 @@
+# 임포트
 import logging
 import time
 from datetime import datetime
@@ -10,6 +11,7 @@ logging.basicConfig(
 )
 
 
+# 배치 작업
 def run_daily_batch() -> None:
     """매일 실행할 배치 작업"""
     logging.info("일일 배치 시작: %s", datetime.now().isoformat())
